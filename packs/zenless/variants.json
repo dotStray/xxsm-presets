@@ -887,6 +887,20 @@
     "hashesPending": true
   },
   {
+    "internalName": "Secilia",
+    "displayName": "Secilia",
+    "baseCharacterId": null,
+    "isDefaultVariant": true,
+    "modFilesName": "Secilia",
+    "image": "images/Secilia.webp",
+    "attributes": {
+      "attribute": "wind",
+      "specialty": "support",
+      "rank": "s"
+    },
+    "hashesPending": true
+  },
+  {
     "internalName": "Seed",
     "displayName": "Seed",
     "baseCharacterId": null,

@@ -1164,7 +1164,7 @@
         "specialty": "Armorer",
         "rank": 4
       },
-      "image": "https://cdn.gachabase.net/zzz/assets/bd3575aca33e7935e3631b50b2781435.png",
+      "image": "https://cdn.gachabase.net/zzz/assets/6b0c232fce010491568399344ca5804b.png",
       "outfits": [
         {
           "key": "skin:3116011",
@@ -1201,7 +1201,8 @@
         {
           "key": "skin:3116031",
           "name": "...",
-          "image": "https://cdn.gachabase.net/zzz/assets/c5fc8059c827d27bf3b6792aba6bfcef.png"
+          "image": "https://cdn.gachabase.net/zzz/assets/c5fc8059c827d27bf3b6792aba6bfcef.png",
+          "imageFrame": "https://cdn.gachabase.net/zzz/assets/9a8ca5a64837870a216fee9bdf1ab248.png"
         }
       ]
     },
@@ -1352,9 +1353,28 @@
       "image": "https://cdn.gachabase.net/zzz/assets/0cbeab1bc0949f02bcbeac87635c4fca.png",
       "outfits": [
         {
-          "key": "skin:3116611"
+          "key": "skin:3116611",
+          "image": "https://cdn.gachabase.net/zzz/assets/42e397bd5319cf2db94e17ad54c48f86.png",
+          "imageFrame": "https://cdn.gachabase.net/zzz/assets/0e4a9f5e321aaf32e2b28afa802694b3.png"
         }
       ]
+    },
+    {
+      "key": "avatar:1671",
+      "name": "Secilia",
+      "joinKeys": [
+        "secilia"
+      ],
+      "branch": "beta",
+      "attributes": {
+        "attribute": [
+          "Wind"
+        ],
+        "specialty": "Support",
+        "rank": 4
+      },
+      "image": "https://cdn.gachabase.net/zzz/assets/26ccafe464612341139c7657ae4a971a.png",
+      "imageFrame": "https://cdn.gachabase.net/zzz/assets/744028e38999495e78b8b7e444925ac9.png"
     }
   ]
 }

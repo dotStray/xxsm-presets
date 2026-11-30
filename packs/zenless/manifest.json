@@ -1,15 +1,15 @@
 {
   "packSchemaVersion": 1,
   "gameId": "zenless",
-  "packVersion": "2026.11.23",
-  "generatedAt": "2026-11-23T00:00:00Z",
+  "packVersion": "2026.11.30",
+  "generatedAt": "2026-11-30T00:00:00Z",
   "builder": "packbuilder 0.1.0",
   "authoredBy": "official",
   "minAppVersion": "0.1.0",
   "counts": {
-    "variants": 103,
+    "variants": 104,
     "skins": 35,
-    "images": 103
+    "images": 104
   },
   "sources": [
     {
