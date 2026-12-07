@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T00:00:00Z",
+  "updatedAt": "2026-12-07T00:00:00Z",
   "packs": [
     {
       "gameId": "genshin",
@@ -12,7 +12,7 @@
           "packVersion": "2026.11.09",
           "packSchemaVersion": 1,
           "minAppVersion": "0.1.0",
-          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.11.30/genshin-2026.11.09.zip",
+          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.12.07/genshin-2026.11.09.zip",
           "sha256": "140df772770f9ab2b5fc23cb72344c42c715031f32a25af19e58a495af6f73db",
           "sizeBytes": 3255681,
           "changelog": "128 characters and 30 skins, 22 still waiting for hashes."
@@ -56,7 +56,7 @@
           "packVersion": "2026.11.16",
           "packSchemaVersion": 1,
           "minAppVersion": "0.1.0",
-          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.11.30/starrail-2026.11.16.zip",
+          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.12.07/starrail-2026.11.16.zip",
           "sha256": "3c0730fb032135537b681b3ca688297b6abe4da3feafdf43790268550e2ef0c9",
           "sizeBytes": 1266601,
           "changelog": "93 characters and 10 skins, 2 still waiting for hashes."
@@ -114,6 +114,15 @@
       "shortName": "ZZZ",
       "importer": "ZZMI",
       "versions": [
+        {
+          "packVersion": "2026.12.07",
+          "packSchemaVersion": 1,
+          "minAppVersion": "0.1.0",
+          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.12.07/zenless-2026.12.07.zip",
+          "sha256": "c9bd26fb538555dcad29cd94eb1338d01e84a9018e47084fc0c8e21166489467",
+          "sizeBytes": 4395803,
+          "changelog": "70 characters and 39 skins, 17 still waiting for hashes."
+        },
         {
           "packVersion": "2026.11.30",
           "packSchemaVersion": 1,
@@ -193,15 +202,6 @@
           "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.09.30/zenless-2026.09.30.zip",
           "sha256": "7e1b841f57051b0287ea86f3b2cbf390f107992a955a7aa593f7b73f53767b50",
           "sizeBytes": 1015911,
-          "changelog": "63 characters and 30 skins, 1 still waiting for hashes."
-        },
-        {
-          "packVersion": "2026.09.25",
-          "packSchemaVersion": 1,
-          "minAppVersion": "0.1.0",
-          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.09.28/zenless-2026.09.25.zip",
-          "sha256": "8bf451feb728ebcc236364ca85ce5edb9918e8cfc2381a249624318367ff5de7",
-          "sizeBytes": 899243,
           "changelog": "63 characters and 30 skins, 1 still waiting for hashes."
         }
       ]

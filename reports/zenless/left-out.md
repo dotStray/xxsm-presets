@@ -1,9 +1,8 @@
 # zenless: what the character list has that the pack does not
 
-5 entries in the character list are not in the pack. Nothing the list has is left out without being named here. To add one anyway, give it a name in "join" in `overrides/zenless.json`, keyed by the entry below.
+4 entries in the character list are not in the pack. Nothing the list has is left out without being named here. To add one anyway, give it a name in "join" in `overrides/zenless.json`, keyed by the entry below.
 
 - `avatar:1502` **Aria (and its 2 outfits)** — another entry, avatar:1501, has the same name and is in the pack as Aria. If this one is a character of its own, give it a name in "join" in overrides.
 - `avatar:1582` **Remielle** — another entry, avatar:1581, has the same name and is in the pack as Remielle. If this one is a character of its own, give it a name in "join" in overrides.
-- `skin:3116011` **an outfit of Sunbringer** — it has no name in the source yet; it is added the week it gets one.
-- `skin:3116061` **an outfit of Sunbringer** — it has no name in the source yet; it is added the week it gets one.
-- `skin:3116611` **an outfit of Robin** — it has no name in the source yet; it is added the week it gets one.
+- `avatar:1605` **Sunbringer** — another entry, avatar:1601, has the same name and is in the pack as Sunbringer. If this one is a character of its own, give it a name in "join" in overrides.
+- `avatar:1681` **"Jinni" Misty** — it is not on gachabase's beta list of agents, which decides who is in (config → roster → betaListDecides).

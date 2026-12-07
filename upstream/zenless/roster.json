@@ -1156,7 +1156,6 @@
       "joinKeys": [
         "sunbringer"
       ],
-      "branch": "beta",
       "attributes": {
         "attribute": [
           "Fire"
@@ -1168,6 +1167,7 @@
       "outfits": [
         {
           "key": "skin:3116011",
+          "name": "Sunbringer: Moonlit Promenade",
           "image": "https://cdn.gachabase.net/zzz/assets/12aaa379148a11c818ae456091e751b3.png",
           "imageFrame": "https://cdn.gachabase.net/zzz/assets/3009b7a60f437aa15fb196e1c80cd332.png"
         }
@@ -1179,7 +1179,19 @@
       "joinKeys": [
         "lindverne"
       ],
-      "image": "https://cdn.gachabase.net/zzz/assets/3316765b1bdb65e4c5978cf893a0fc5a.png"
+      "attributes": {
+        "rank": 4
+      },
+      "image": "https://cdn.gachabase.net/zzz/assets/5879680def5e4efc423dceb0d7b881bc.png",
+      "imageFrame": "https://cdn.gachabase.net/zzz/assets/5a47d906b18647e43af2d4b1627cc4dc.png",
+      "outfits": [
+        {
+          "key": "skin:3116021",
+          "name": "Sunbringer: Moonlit Promenade",
+          "image": "https://cdn.gachabase.net/zzz/assets/fc653178d9b54dbc5567cb4a6e55466e.png",
+          "imageFrame": "https://cdn.gachabase.net/zzz/assets/fbaa7c53c7c4becfaf763788248c2784.png"
+        }
+      ]
     },
     {
       "key": "avatar:1603",
@@ -1187,7 +1199,6 @@
       "joinKeys": [
         "campuslead"
       ],
-      "branch": "beta",
       "attributes": {
         "attribute": [
           "Ether"
@@ -1200,7 +1211,7 @@
       "outfits": [
         {
           "key": "skin:3116031",
-          "name": "...",
+          "name": "Sunbringer: Moonlit Promenade",
           "image": "https://cdn.gachabase.net/zzz/assets/c5fc8059c827d27bf3b6792aba6bfcef.png",
           "imageFrame": "https://cdn.gachabase.net/zzz/assets/9a8ca5a64837870a216fee9bdf1ab248.png"
         }
@@ -1221,16 +1232,31 @@
       "image": "https://cdn.gachabase.net/zzz/assets/3316765b1bdb65e4c5978cf893a0fc5a.png"
     },
     {
+      "key": "avatar:1605",
+      "name": "Sunbringer",
+      "joinKeys": [
+        "sunbringer"
+      ],
+      "attributes": {
+        "attribute": [
+          "Fire"
+        ],
+        "specialty": "Armorer",
+        "rank": 4
+      },
+      "image": "https://cdn.gachabase.net/zzz/assets/6b0c232fce010491568399344ca5804b.png"
+    },
+    {
       "key": "avatar:1606",
       "name": "Sunbringer",
       "joinKeys": [
         "sunbringer"
       ],
-      "branch": "beta",
       "image": "https://cdn.gachabase.net/zzz/assets/3316765b1bdb65e4c5978cf893a0fc5a.png",
       "outfits": [
         {
           "key": "skin:3116061",
+          "name": "Sunbringer: Moonlit Promenade",
           "image": "https://cdn.gachabase.net/zzz/assets/12aaa379148a11c818ae456091e751b3.png",
           "imageFrame": "https://cdn.gachabase.net/zzz/assets/3009b7a60f437aa15fb196e1c80cd332.png"
         }
@@ -1326,7 +1352,6 @@
       "joinKeys": [
         "kafka"
       ],
-      "branch": "beta",
       "attributes": {
         "attribute": [
           "Electric"
@@ -1342,7 +1367,6 @@
       "joinKeys": [
         "robin"
       ],
-      "branch": "beta",
       "attributes": {
         "attribute": [
           "Ether"
@@ -1354,6 +1378,7 @@
       "outfits": [
         {
           "key": "skin:3116611",
+          "name": "Robin: Cosmic Beat",
           "image": "https://cdn.gachabase.net/zzz/assets/42e397bd5319cf2db94e17ad54c48f86.png",
           "imageFrame": "https://cdn.gachabase.net/zzz/assets/0e4a9f5e321aaf32e2b28afa802694b3.png"
         }
@@ -1373,8 +1398,30 @@
         "specialty": "Support",
         "rank": 4
       },
-      "image": "https://cdn.gachabase.net/zzz/assets/26ccafe464612341139c7657ae4a971a.png",
-      "imageFrame": "https://cdn.gachabase.net/zzz/assets/744028e38999495e78b8b7e444925ac9.png"
+      "image": "https://cdn.gachabase.net/zzz/assets/a6c8b7b4fc08e350f525a842d3133aa8.png"
+    },
+    {
+      "key": "avatar:1691",
+      "name": "Hugie",
+      "joinKeys": [
+        "hugie"
+      ],
+      "branch": "beta",
+      "attributes": {
+        "attribute": [
+          "Ice"
+        ],
+        "specialty": "Rupture",
+        "rank": 4
+      },
+      "image": "https://cdn.gachabase.net/zzz/assets/2b65ab7e9dfb4d6a05da50a8120aa2fe.png"
+    }
+  ],
+  "leftOut": [
+    {
+      "key": "avatar:1681",
+      "name": "\"Jinni\" Misty",
+      "reason": "it is not on gachabase's beta list of agents, which decides who is in (config → roster → betaListDecides)"
     }
   ]
 }

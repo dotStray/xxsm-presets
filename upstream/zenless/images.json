@@ -129,6 +129,10 @@
     "source": "https://cdn.gachabase.net/zzz/assets/047944013ad775f2f13eb367e4ba4f2c.png",
     "sha256": "079da1aff324657a8202202095999475d6e949706fbcbe6bb248e6a4027ef471"
   },
+  "Hugie": {
+    "source": "https://cdn.gachabase.net/zzz/assets/2b65ab7e9dfb4d6a05da50a8120aa2fe.png",
+    "sha256": "fb1b63fa656a28e2940c3411a5b29a510098f776b1e13c2a7d364c9b3bdea3de"
+  },
   "Hugo": {
     "source": "https://cdn.gachabase.net/zzz/assets/3ecb79f698995c3ece15fe8d1675d6c0.png",
     "sha256": "6a91d6c2201bf6333038bedd53c31dccfb953ee53a5cb27a2f62a6abeb0bcd76"
@@ -311,15 +315,19 @@
     "source": "https://cdn.gachabase.net/zzz/assets/0cbeab1bc0949f02bcbeac87635c4fca.png",
     "sha256": "ede70e97ffa4f146e587026754ef8a61c8044fbe849795850bf78c1187f14b0e"
   },
+  "RobinRobin": {
+    "source": "https://cdn.gachabase.net/zzz/assets/42e397bd5319cf2db94e17ad54c48f86.png",
+    "frame": "https://cdn.gachabase.net/zzz/assets/0e4a9f5e321aaf32e2b28afa802694b3.png",
+    "frameScale": 2.0,
+    "sha256": "110746e60be617ca4de10a42e6fa93421b53af31b279b79c67a87aa34c40e361"
+  },
   "Roxy": {
     "source": "https://cdn.gachabase.net/zzz/assets/386b80141590c07add669b27246d96df.png",
     "sha256": "b5c4012e9a06d722b0b82a0d5360f0363eaf762b6f29c38913f614ef77e2b22a"
   },
   "Secilia": {
-    "source": "https://cdn.gachabase.net/zzz/assets/26ccafe464612341139c7657ae4a971a.png",
-    "frame": "https://cdn.gachabase.net/zzz/assets/744028e38999495e78b8b7e444925ac9.png",
-    "frameScale": 2.0,
-    "sha256": "4684f53dbdad4a803616c537ff402fef65caeb8ba8068319bf56ef9570453f34"
+    "source": "https://cdn.gachabase.net/zzz/assets/a6c8b7b4fc08e350f525a842d3133aa8.png",
+    "sha256": "0c4122cb8d00c070dcf11446f3f3c51389d01b6dfcee56b5de336676895dabe6"
   },
   "Seed": {
     "source": "https://cdn.gachabase.net/zzz/assets/cf6a2c52411f787c1aaedef0ea714029.png",
@@ -370,6 +378,24 @@
     "frame": "https://cdn.gachabase.net/zzz/assets/9a8ca5a64837870a216fee9bdf1ab248.png",
     "frameScale": 2.0,
     "sha256": "43c5bcdf31befcf6ae2b9d0c54500b83f5bbeb76fff956f7de167b445cabf53f"
+  },
+  "SunbringerSunbringer": {
+    "source": "https://cdn.gachabase.net/zzz/assets/12aaa379148a11c818ae456091e751b3.png",
+    "frame": "https://cdn.gachabase.net/zzz/assets/3009b7a60f437aa15fb196e1c80cd332.png",
+    "frameScale": 2.0,
+    "sha256": "5f43ea55214759b531c214f76f3866e48efc666a386e858896988b469dd192d0"
+  },
+  "SunbringerSunbringerMoonlitPromenade": {
+    "source": "https://cdn.gachabase.net/zzz/assets/fc653178d9b54dbc5567cb4a6e55466e.png",
+    "frame": "https://cdn.gachabase.net/zzz/assets/fbaa7c53c7c4becfaf763788248c2784.png",
+    "frameScale": 2.0,
+    "sha256": "64a86d73f005ec834779c4fd4e74421f9d8e72142acecef8a076febe1137ca6e"
+  },
+  "SunbringerSunbringerMoonlitPromenade2": {
+    "source": "https://cdn.gachabase.net/zzz/assets/12aaa379148a11c818ae456091e751b3.png",
+    "frame": "https://cdn.gachabase.net/zzz/assets/3009b7a60f437aa15fb196e1c80cd332.png",
+    "frameScale": 2.0,
+    "sha256": "5f43ea55214759b531c214f76f3866e48efc666a386e858896988b469dd192d0"
   },
   "Sunna": {
     "source": "https://cdn.gachabase.net/zzz/assets/4b4e0e6888e17718b14d7070d6624e58.png",
