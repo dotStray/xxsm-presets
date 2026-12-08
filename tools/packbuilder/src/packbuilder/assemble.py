@@ -39,6 +39,23 @@ from packbuilder.settings import Overrides
 
 HIGH, MEDIUM, LOW = "high", "medium", "low"
 
+
+def own_title(outfit_name: str, base: "Variant") -> str:
+    """The outfit's own name, without its character's name in front of it.
+
+    Gachabase names Zenless outfits "Robin: Cosmic Beat" and "Hoshimi Miyabi: Dignified Blossom".
+    The words before the colon name the character, not the outfit, so they name no hash folder
+    either. A colon after anything else is part of the outfit's name.
+    """
+    head, colon, tail = outfit_name.partition(":")
+    if not colon or not ascii_words(tail):
+        return outfit_name
+    character_words = {w.lower() for w in ascii_words(split_camel(base.name)) + ascii_words(base.display)}
+    if any(w.lower() in character_words for w in ascii_words(head)):
+        return tail.strip()
+    return outfit_name
+
+
 # Words no hash folder is named after.
 FILLER = {"the", "and", "for", "with", "from"}
 
@@ -252,7 +269,8 @@ def assemble(
         # The hash repositories name an outfit after its character and one word of the outfit's
         # name ("GanyuTwilight" for Twilight Blossom, "CastoriceFlutter" for Gossamer Flutter), so
         # that folder is this outfit's, whenever it arrives. One that has waited keeps its name.
-        for word in [pascal(w) for w in ascii_words(outfit.name)] + [pascal(outfit.name)]:
+        title = own_title(outfit.name, base)
+        for word in [pascal(w) for w in ascii_words(title)] + [pascal(title)]:
             candidate = free(base.name + word)
             if candidate and not candidate.container:
                 claimed[candidate.name.lower()] = name or candidate.name
@@ -266,11 +284,12 @@ def assemble(
         if not name:
             # Named like the folder that will come: the character and the outfit's first word that
             # says something ("TravelerBoyHeaven" for As Heaven and Earth Are Made Anew).
-            words = [w for w in ascii_words(outfit.name) if len(w) > 2 and w.lower() not in FILLER] or ascii_words(outfit.name)
+            title = own_title(outfit.name, base)
+            words = [w for w in ascii_words(title) if len(w) > 2 and w.lower() not in FILLER] or ascii_words(title)
             # Not a folder's name, and not a name another outfit already goes by.
             reserved = set(folders_by_key) | {n.lower() for n, _ in chosen_outfits.values() if n}
             short = base.name + (pascal(words[0]) if words else "")
-            name = short if words and not names.get(short) and short.lower() not in reserved else names.unique(base.name + pascal(outfit.name), reserved)
+            name = short if words and not names.get(short) and short.lower() not in reserved else names.unique(base.name + pascal(title), reserved)
         if names.get(name):
             errors.append(f"Outfit {outfit.key} ('{outfit.name or name}') would be called '{name}', which another variant already is. Fix \"join\" in overrides.")
             continue

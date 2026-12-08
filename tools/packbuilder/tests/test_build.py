@@ -160,6 +160,50 @@ class AssembleTest(unittest.TestCase):
         result = self.run_it([traveler], [folder("Traveler", "00000001")])
         self.assertIn("TravelerHeaven", self.by_name(result))
 
+    def test_an_outfit_named_after_its_character_first_is_named_by_its_own_words(self):
+        # Gachabase names Zenless outfits "Robin: Cosmic Beat": the character's name, then the
+        # outfit's. The character's name is not a word of the outfit ("RobinRobin").
+        robin = character("a:1", "Robin")
+        robin.outfits = [roster.Outfit("skin:3116611", "Robin: Cosmic Beat", None)]
+        miyabi = character("a:2", "Miyabi")
+        miyabi.outfits = [roster.Outfit("skin:3110911", "Hoshimi Miyabi: Dignified Blossom", None)]
+        result = self.run_it([robin, miyabi], [folder("Robin", "00000001"), folder("Miyabi", "00000002")])
+        variants = self.by_name(result)
+        self.assertEqual(result.errors, [])
+        self.assertEqual((variants["RobinCosmic"].parent, variants["RobinCosmic"].display), ("Robin", "Robin: Cosmic Beat"))
+        self.assertEqual(variants["MiyabiDignified"].display, "Hoshimi Miyabi: Dignified Blossom")
+        self.assertNotIn("RobinRobin", variants)
+
+    def test_an_outfit_named_after_its_character_first_still_finds_its_folder_and_falls_back(self):
+        castorice = character("a:1", "Castorice")
+        castorice.outfits = [roster.Outfit("skin:1140701", "Castorice: Gossamer Flutter", None)]
+        joined = self.run_it([castorice], [folder("Castorice", "00000001"), folder("CastoriceFlutter", "00000002")])
+        self.assertTrue(self.by_name(joined)["CastoriceFlutter"].hashes)
+        remielle = character("a:2", "Remielle")
+        remielle.outfits = [
+            roster.Outfit("skin:3115813", "Remielle: Moonlight Whispers (Veil)", None),
+            roster.Outfit("skin:3115811", "Remielle: Moonlight Whispers", None),
+        ]
+        result = self.run_it([remielle], [folder("Remielle", "00000001")], ledger={"a:2": "Remielle", "skin:3115811": "RemielleMoonlight"})
+        veil = next(v for v in result.variants if v.roster_key == "skin:3115813")
+        self.assertEqual(result.errors, [])
+        self.assertEqual(veil.name, "RemielleMoonlightWhispersVeil")
+
+    def test_a_published_outfit_named_after_its_character_twice_keeps_that_name(self):
+        robin = character("a:1", "Robin")
+        robin.outfits = [roster.Outfit("skin:3116611", "Robin: Cosmic Beat", None)]
+        result = self.run_it([robin], [folder("Robin", "00000001"), folder("RobinCosmic", "00000002")], ledger={"a:1": "Robin", "skin:3116611": "RobinRobin"})
+        variants = self.by_name(result)
+        self.assertEqual(result.errors, [])
+        self.assertNotIn("RobinCosmic", variants)  # the published outfit's folder, not a new outfit
+        self.assertEqual(variants["RobinRobin"].hashes[0]["hash"], "00000002")
+
+    def test_a_colon_after_something_other_than_the_character_s_name_is_part_of_the_outfit(self):
+        ganyu = character("a:1", "Ganyu")
+        ganyu.outfits = [roster.Outfit("skin:1", "Lantern Rite: Twilight", None)]
+        result = self.run_it([ganyu], [folder("Ganyu", "00000001")])
+        self.assertIn("GanyuLantern", self.by_name(result))
+
     def test_a_published_outfit_keeps_its_folder_before_another_outfit_s_words_can_take_it(self):
         remielle = character("a:1", "Remielle")
         remielle.outfits = [
