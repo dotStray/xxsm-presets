@@ -13,7 +13,8 @@ The two stages meet here and nowhere else. The rules, in order:
    ledger or the overrides to say who it is, is not added twice: it is reported as left out.
 4. **An outfit the character list names is an outfit from that day**, joined to the hash folder
    named after its character and any word of its name ("CastoriceFlutter" for Gossamer Flutter),
-   now or whenever the folder arrives. It keeps the name it was first published under.
+   now or whenever the folder arrives. It keeps the name it was first published under. Outfits of
+   one character that an override joins to one name are one outfit.
 5. **A hash folder no roster character claimed** is an outfit of the character whose name it
    starts with, or a character of its own. Every such guess goes into the inference report,
    and a guess the builder is not sure of stops the build until ``overrides/<game>.json`` says
@@ -290,7 +291,13 @@ def assemble(
             reserved = set(folders_by_key) | {n.lower() for n, _ in chosen_outfits.values() if n}
             short = base.name + (pascal(words[0]) if words else "")
             name = short if words and not names.get(short) and short.lower() not in reserved else names.unique(base.name + pascal(title), reserved)
-        if names.get(name):
+        existing = names.get(name)
+        if existing and overrides.join.get(outfit.key) == name and existing.origin == "roster outfit" and existing.parent == base.name:
+            # Several outfits "join" names as one, as the character list gives one outfit once per
+            # form (Sunbringer's Moonlit Promenade). The first listed speaks for it, as with characters.
+            ledger[outfit.key] = existing.name
+            continue
+        if existing:
             errors.append(f"Outfit {outfit.key} ('{outfit.name or name}') would be called '{name}', which another variant already is. Fix \"join\" in overrides.")
             continue
         ledger[outfit.key] = name

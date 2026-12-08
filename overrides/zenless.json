@@ -7,7 +7,11 @@
     "avatar:1602": "Sunbringer",
     "avatar:1603": "Sunbringer",
     "avatar:1604": "Sunbringer",
-    "avatar:1606": "Sunbringer"
+    "avatar:1606": "Sunbringer",
+    "skin:3116011": "SunbringerMoonlit",
+    "skin:3116021": "SunbringerMoonlit",
+    "skin:3116031": "SunbringerMoonlit",
+    "skin:3116061": "SunbringerMoonlit"
   },
   "partOf": {
     "Lindverne": "Sunbringer",
@@ -17,7 +21,14 @@
   "aliases": {
     "Sunbringer": ["Lindverne", "Dracaene", "CampusLead"]
   },
-  "retired": ["Lindverne", "CampusLead"],
+  "retired": [
+    "Lindverne",
+    "CampusLead",
+    "Sunbringer2",
+    "SunbringerSunbringer",
+    "SunbringerSunbringerMoonlitPromenade",
+    "SunbringerSunbringerMoonlitPromenade2"
+  ],
   "parents": {
     "Belle": null,
     "Wise": null,

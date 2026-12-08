@@ -22,14 +22,26 @@ FORMS = (
 )
 OLD_LEDGER = {"avatar:1601": "Sunbringer", "avatar:1602": "Lindverne", "avatar:1603": "CampusLead"}
 FORM_NAMES = {"Sunbringer", "Lindverne", "CampusLead", "Dracaene"}
+# Gachabase lists the Moonlit Promenade outfit once per form; the pack published it four times.
+MOONLIT = {1601: "skin:3116011", 1602: "skin:3116021", 1603: "skin:3116031", 1606: "skin:3116061"}
+MOONLIT_PUBLISHED = {
+    "skin:3116011": "SunbringerSunbringer",
+    "skin:3116021": "SunbringerSunbringerMoonlitPromenade",
+    "skin:3116031": "Sunbringer2",
+    "skin:3116061": "SunbringerSunbringerMoonlitPromenade2",
+}
 
 
 class SunbringerOverrideTest(unittest.TestCase):
-    def assemble(self, order=FORMS, folders=()):
+    def assemble(self, order=FORMS, folders=(), ledger=OLD_LEDGER):
         characters = [
             roster.Character(key=f"avatar:{number}", name=name, **roster.keys_for(name))
             for number, name in order
         ]
+        for character in characters:
+            number = int(character.key.split(":")[1])
+            if number in MOONLIT:
+                character.outfits = [roster.Outfit(MOONLIT[number], "Sunbringer: Moonlit Promenade", f"art-{number}")]
         overrides = load_overrides(ROOT / "overrides/zenless.json")
         # Supply unrelated variants whose display-name corrections are validated too.
         characters += [
@@ -39,7 +51,7 @@ class SunbringerOverrideTest(unittest.TestCase):
         ]
         return assemble.assemble(
             load_config(ROOT / "config/zenless.json"), overrides, characters,
-            list(folders), OLD_LEDGER, manual.Manual(),
+            list(folders), ledger, manual.Manual(),
         )
 
     def test_sunbringers_roster_forms_are_one_agent_despite_old_ledger_names(self):
@@ -78,12 +90,31 @@ class SunbringerOverrideTest(unittest.TestCase):
                     )
                     self.assertTrue(all(e["variant"] == "Sunbringer" for e in sunbringer.hashes))
 
-    def test_only_the_two_duplicate_published_ids_are_explicitly_retired(self):
+    def test_the_moonlit_promenade_outfits_are_one_outfit_in_any_roster_order(self):
+        moonlit = Folder("SunbringerMoonlit", "SunbringerMoonlit", helpers.component("00000005"))
+        for order in itertools.permutations(FORMS):
+            for available in ([], [moonlit]):
+                with self.subTest(order=order, folders=[f.name for f in available]):
+                    result = self.assemble(order, available, {**OLD_LEDGER, **MOONLIT_PUBLISHED})
+                    self.assertEqual(result.errors, [])
+                    outfits = [v for v in result.variants if v.parent == "Sunbringer"]
+                    self.assertEqual([v.name for v in outfits], ["SunbringerMoonlit"])
+                    self.assertEqual(outfits[0].display, "Sunbringer: Moonlit Promenade")
+                    self.assertEqual([e["hash"] for e in outfits[0].hashes if e["kind"] == "ib"], ["00000005"] if available else [])
+                    for key in MOONLIT_PUBLISHED:
+                        self.assertEqual(result.ledger[key], "SunbringerMoonlit")
+        # The portrait is the first listed form's, as Sunbringer's own is.
+        self.assertEqual(next(v for v in self.assemble().variants if v.name == "SunbringerMoonlit").image_url, "art-1601")
+
+    def test_only_the_duplicate_published_ids_are_explicitly_retired(self):
         overrides = load_overrides(ROOT / "overrides/zenless.json")
-        result = self.assemble()
-        previous = [{"internalName": name} for name in OLD_LEDGER.values()]
+        result = self.assemble(ledger={**OLD_LEDGER, **MOONLIT_PUBLISHED})
+        previous = [{"internalName": name} for name in {**OLD_LEDGER, **MOONLIT_PUBLISHED}.values()]
         current = [{"internalName": v.name} for v in result.variants]
-        self.assertEqual(set(overrides.retired), {"Lindverne", "CampusLead"})
+        self.assertEqual(
+            set(overrides.retired),
+            {"Lindverne", "CampusLead"} | set(MOONLIT_PUBLISHED.values()),
+        )
         self.assertEqual(checks.guard(previous, {}, current, {}, overrides.retired, []), [])
         self.assertTrue(checks.guard(previous, {}, current, {}, [], []))
 

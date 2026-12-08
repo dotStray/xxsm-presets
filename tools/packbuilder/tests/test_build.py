@@ -160,6 +160,26 @@ class AssembleTest(unittest.TestCase):
         result = self.run_it([traveler], [folder("Traveler", "00000001")])
         self.assertIn("TravelerHeaven", self.by_name(result))
 
+    def test_outfits_joined_to_one_name_are_one_outfit(self):
+        # Gachabase lists Sunbringer's Moonlit Promenade once per form; "join" makes them one.
+        robin = character("a:1", "Robin")
+        robin.outfits = [roster.Outfit("skin:1", "Robin: Cosmic Beat", "first-art"), roster.Outfit("skin:2", "Robin: Cosmic Beat", "second-art")]
+        overrides = Overrides(join={"skin:1": "RobinCosmic", "skin:2": "RobinCosmic"})
+        result = self.run_it([robin], [folder("Robin", "00000001"), folder("RobinCosmic", "00000002")], overrides=overrides)
+        outfits = [v for v in result.variants if v.parent == "Robin"]
+        self.assertEqual(result.errors, [])
+        self.assertEqual([v.name for v in outfits], ["RobinCosmic"])
+        self.assertEqual((outfits[0].image_url, outfits[0].hashes[0]["hash"]), ("first-art", "00000002"))
+        self.assertEqual((result.ledger["skin:1"], result.ledger["skin:2"]), ("RobinCosmic", "RobinCosmic"))
+
+    def test_an_outfit_is_not_joined_to_another_character_s_outfit(self):
+        robin, ganyu = character("a:1", "Robin"), character("a:2", "Ganyu")
+        robin.outfits = [roster.Outfit("skin:1", "Robin: Cosmic Beat", None)]
+        ganyu.outfits = [roster.Outfit("skin:2", "Twilight Blossom", None)]
+        overrides = Overrides(join={"skin:1": "RobinCosmic", "skin:2": "RobinCosmic"})
+        result = self.run_it([robin, ganyu], [folder("Robin", "00000001"), folder("Ganyu", "00000002")], overrides=overrides)
+        self.assertTrue(any("skin:2" in e and "another variant already is" in e for e in result.errors))
+
     def test_an_outfit_named_after_its_character_first_is_named_by_its_own_words(self):
         # Gachabase names Zenless outfits "Robin: Cosmic Beat": the character's name, then the
         # outfit's. The character's name is not a word of the outfit ("RobinRobin").
