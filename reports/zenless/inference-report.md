@@ -29,10 +29,7 @@
 | RobinRobin | Robin | the character list names it as an outfit | high |
 | SeverianSolemnly | Severian | the character list names it as an outfit | high |
 | SigridSummer | Sigrid | the character list names it as an outfit | high |
-| Sunbringer2 | Sunbringer | the character list names it as an outfit | high |
-| SunbringerSunbringer | Sunbringer | the character list names it as an outfit | high |
-| SunbringerSunbringerMoonlitPromenade | Sunbringer | the character list names it as an outfit | high |
-| SunbringerSunbringerMoonlitPromenade2 | Sunbringer | the character list names it as an outfit | high |
+| SunbringerMoonlit | Sunbringer | the character list names it as an outfit | high |
 | SunnaKfc | Sunna | the character list names it as an outfit | high |
 | SunnaMaid | Sunna | the character list names it as an outfit | high |
 | VelinaLeisure | Velina | the character list names it as an outfit | high |

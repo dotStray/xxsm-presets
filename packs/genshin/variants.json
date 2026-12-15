@@ -1460,6 +1460,20 @@
     }
   },
   {
+    "internalName": "Pingmo",
+    "displayName": "Pingmo",
+    "baseCharacterId": null,
+    "isDefaultVariant": true,
+    "modFilesName": "Pingmo",
+    "image": "images/Pingmo.webp",
+    "attributes": {
+      "element": "hydro",
+      "weaponClass": "polearm",
+      "rarity": 5
+    },
+    "hashesPending": true
+  },
+  {
     "internalName": "Prune",
     "displayName": "Prune",
     "baseCharacterId": null,
@@ -1471,6 +1485,20 @@
       "weaponClass": "catalyst",
       "rarity": 4
     }
+  },
+  {
+    "internalName": "Qingping",
+    "displayName": "Qingping",
+    "baseCharacterId": null,
+    "isDefaultVariant": true,
+    "modFilesName": "Qingping",
+    "image": "images/Qingping.webp",
+    "attributes": {
+      "element": "cryo",
+      "weaponClass": "catalyst",
+      "rarity": 4
+    },
+    "hashesPending": true
   },
   {
     "internalName": "Qiqi",

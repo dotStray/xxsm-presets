@@ -1,15 +1,15 @@
 {
   "packSchemaVersion": 1,
   "gameId": "genshin",
-  "packVersion": "2026.11.09",
-  "generatedAt": "2026-11-09T00:00:00Z",
+  "packVersion": "2026.12.15",
+  "generatedAt": "2026-12-15T00:00:00Z",
   "builder": "packbuilder 0.1.0",
   "authoredBy": "official",
   "minAppVersion": "0.1.0",
   "counts": {
-    "variants": 158,
+    "variants": 160,
     "skins": 30,
-    "images": 158
+    "images": 160
   },
   "sources": [
     {

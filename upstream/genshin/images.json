@@ -439,9 +439,17 @@
     "source": "https://cdn.gachabase.net/gi/assets/fbc5826159a5fa593819c076b58de639.png",
     "sha256": "69631bd242d4706a7db7df3fff5e681d3b035b01d21595d08fd190629855cb6d"
   },
+  "Pingmo": {
+    "source": "https://cdn.gachabase.net/gi/assets/56424335d86cd504eb4ad4243ebedd95.png",
+    "sha256": "d5de1c63cad326cef510fbd44c66bf4d051b09453af8c88db559841449804f93"
+  },
   "Prune": {
     "source": "https://cdn.gachabase.net/gi/assets/08f1bb1047faccb1fef6c98eb3ad1ef8.png",
     "sha256": "fe538b7819ea989fe7dd59118e0c2aebfea128880a6397c8e45671d01134b009"
+  },
+  "Qingping": {
+    "source": "https://cdn.gachabase.net/gi/assets/1cf4cfa47be4bfe0b13511c6439a6c5d.png",
+    "sha256": "a516fc43c919971a49cb84ef833f1e3161948c694d6f3ded1dec9a045fd11f8d"
   },
   "Qiqi": {
     "source": "https://cdn.gachabase.net/gi/assets/68b9e869712b02ff116a99d62c4873d4.png",

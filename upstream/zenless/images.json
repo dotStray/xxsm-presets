@@ -326,8 +326,8 @@
     "sha256": "b5c4012e9a06d722b0b82a0d5360f0363eaf762b6f29c38913f614ef77e2b22a"
   },
   "Secilia": {
-    "source": "https://cdn.gachabase.net/zzz/assets/a6c8b7b4fc08e350f525a842d3133aa8.png",
-    "sha256": "0c4122cb8d00c070dcf11446f3f3c51389d01b6dfcee56b5de336676895dabe6"
+    "source": "https://cdn.gachabase.net/zzz/assets/2248bf1045f1df047342707593eb99bc.png",
+    "sha256": "acda5c4efe47de288f10cb445ab22de9c603248333fe1756ca974d76f1315128"
   },
   "Seed": {
     "source": "https://cdn.gachabase.net/zzz/assets/cf6a2c52411f787c1aaedef0ea714029.png",
@@ -373,25 +373,7 @@
     "source": "https://cdn.gachabase.net/zzz/assets/6b0c232fce010491568399344ca5804b.png",
     "sha256": "7ed6c2882e3289b9d8e0498306ca3280ecbb92d5f7d5f4d8862acf31a3d2e7b4"
   },
-  "Sunbringer2": {
-    "source": "https://cdn.gachabase.net/zzz/assets/c5fc8059c827d27bf3b6792aba6bfcef.png",
-    "frame": "https://cdn.gachabase.net/zzz/assets/9a8ca5a64837870a216fee9bdf1ab248.png",
-    "frameScale": 2.0,
-    "sha256": "43c5bcdf31befcf6ae2b9d0c54500b83f5bbeb76fff956f7de167b445cabf53f"
-  },
-  "SunbringerSunbringer": {
-    "source": "https://cdn.gachabase.net/zzz/assets/12aaa379148a11c818ae456091e751b3.png",
-    "frame": "https://cdn.gachabase.net/zzz/assets/3009b7a60f437aa15fb196e1c80cd332.png",
-    "frameScale": 2.0,
-    "sha256": "5f43ea55214759b531c214f76f3866e48efc666a386e858896988b469dd192d0"
-  },
-  "SunbringerSunbringerMoonlitPromenade": {
-    "source": "https://cdn.gachabase.net/zzz/assets/fc653178d9b54dbc5567cb4a6e55466e.png",
-    "frame": "https://cdn.gachabase.net/zzz/assets/fbaa7c53c7c4becfaf763788248c2784.png",
-    "frameScale": 2.0,
-    "sha256": "64a86d73f005ec834779c4fd4e74421f9d8e72142acecef8a076febe1137ca6e"
-  },
-  "SunbringerSunbringerMoonlitPromenade2": {
+  "SunbringerMoonlit": {
     "source": "https://cdn.gachabase.net/zzz/assets/12aaa379148a11c818ae456091e751b3.png",
     "frame": "https://cdn.gachabase.net/zzz/assets/3009b7a60f437aa15fb196e1c80cd332.png",
     "frameScale": 2.0,

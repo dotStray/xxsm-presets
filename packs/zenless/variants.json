@@ -1073,72 +1073,12 @@
     "hashesPending": true
   },
   {
-    "internalName": "Sunbringer2",
+    "internalName": "SunbringerMoonlit",
     "displayName": "Sunbringer: Moonlit Promenade",
     "baseCharacterId": "Sunbringer",
     "isDefaultVariant": false,
-    "modFilesName": "Sunbringer2",
-    "image": "images/Sunbringer2.webp",
-    "attributes": {
-      "attribute": [
-        "fire",
-        "ether"
-      ],
-      "specialty": [
-        "armorer",
-        "attack"
-      ],
-      "rank": "s"
-    },
-    "hashesPending": true
-  },
-  {
-    "internalName": "SunbringerSunbringer",
-    "displayName": "Sunbringer: Moonlit Promenade",
-    "baseCharacterId": "Sunbringer",
-    "isDefaultVariant": false,
-    "modFilesName": "SunbringerSunbringer",
-    "image": "images/SunbringerSunbringer.webp",
-    "attributes": {
-      "attribute": [
-        "fire",
-        "ether"
-      ],
-      "specialty": [
-        "armorer",
-        "attack"
-      ],
-      "rank": "s"
-    },
-    "hashesPending": true
-  },
-  {
-    "internalName": "SunbringerSunbringerMoonlitPromenade",
-    "displayName": "Sunbringer: Moonlit Promenade",
-    "baseCharacterId": "Sunbringer",
-    "isDefaultVariant": false,
-    "modFilesName": "SunbringerSunbringerMoonlitPromenade",
-    "image": "images/SunbringerSunbringerMoonlitPromenade.webp",
-    "attributes": {
-      "attribute": [
-        "fire",
-        "ether"
-      ],
-      "specialty": [
-        "armorer",
-        "attack"
-      ],
-      "rank": "s"
-    },
-    "hashesPending": true
-  },
-  {
-    "internalName": "SunbringerSunbringerMoonlitPromenade2",
-    "displayName": "Sunbringer: Moonlit Promenade",
-    "baseCharacterId": "Sunbringer",
-    "isDefaultVariant": false,
-    "modFilesName": "SunbringerSunbringerMoonlitPromenade2",
-    "image": "images/SunbringerSunbringerMoonlitPromenade2.webp",
+    "modFilesName": "SunbringerMoonlit",
+    "image": "images/SunbringerMoonlit.webp",
     "attributes": {
       "attribute": [
         "fire",

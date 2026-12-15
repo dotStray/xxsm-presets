@@ -50,7 +50,7 @@
           "image": "https://cdn.gachabase.net/gi/assets/e4e4cf9ff4e070c23b5e94052b2ed98c.png"
         }
       ],
-      "sourceHash": "release:r2:2dfb4a7fa6f755b84acbce0192b23d58:66314b580e747958d85f9d38f70d2327:4bf597a8f15af3487d901475938ad990"
+      "sourceHash": "release:r2:627436a52fc571841335b348b77cabc5:66314b580e747958d85f9d38f70d2327:a5be8260487bac72254447e0ae9b07ba"
     },
     {
       "key": "avatar:100000051",
@@ -491,7 +491,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/d15fb2b55d19526020703ced81f85f7d.png",
-      "sourceHash": "release:r2:ef562e7bd2f59ce866c68a450f4d0dff:12de009554a468599ac964e2354c552c:7ce9381c5ba900e95f5ad1a8a6e60a51"
+      "sourceHash": "release:r2:43035e234b5698e32a4d5bf93338fc74:12de009554a468599ac964e2354c552c:6dee33ce188db7d63da8b8e4015fcb17"
     },
     {
       "key": "avatar:10000023",
@@ -617,7 +617,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/37de10beba5ba9b67d9fcc44d5de6574.png",
-      "sourceHash": "release:r2:a3929bf7a56f2f34f0e1c129dc54ea8f:a24a8e56b1e674753b7d432f361f246b:c00fe8a77a1eba57e1923d3bf6e1eb30"
+      "sourceHash": "release:r2:5a8f064d3116d81ed4a75f4ac09d601d:a24a8e56b1e674753b7d432f361f246b:225d90175161a755b13e97792e4dc23b"
     },
     {
       "key": "avatar:10000031",
@@ -687,7 +687,7 @@
         "rarity": 4
       },
       "image": "https://cdn.gachabase.net/gi/assets/6adf6bebd61db037c8990cf2a925be94.png",
-      "sourceHash": "release:r2:67db98b7818232d4cac0a91c1ad92f3a:23c92d8cfbe5af4f503f1208af0aee71:6c1275c4030f17f21e2e55f809bb5b96"
+      "sourceHash": "release:r2:c4f39cfb4003459a9809abbb6a662fb8:23c92d8cfbe5af4f503f1208af0aee71:4058237398fdc226a91f6cd44f61cc83"
     },
     {
       "key": "avatar:10000035",
@@ -972,7 +972,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/ec1e5cb4edd2aee8c1ffb16fd0e494cd.png",
-      "sourceHash": "release:r2:20b3df7b3809741036e1a7a51fb890b2:f795507a839d89204856074addfbd177:b7099fc4caeb57f6fb489f768cd0c431"
+      "sourceHash": "release:r2:36afee45a03c3ddf77aa97eb1ea8bf80:f795507a839d89204856074addfbd177:a3cf1679f5fa6af75b3beeaad5d5fd7f"
     },
     {
       "key": "avatar:10000053",
@@ -1235,7 +1235,7 @@
         "rarity": 4
       },
       "image": "https://cdn.gachabase.net/gi/assets/81c977ea85b332a69b215a43753de307.png",
-      "sourceHash": "release:r2:322a75ac34d4d3f9a7d37fd21291860e:d89407d1eeb1800837c216b199b13aa8:2722ea43385461e5269c27feb8372a9e"
+      "sourceHash": "release:r2:0f395b5a0be8b78dc4dc4b831ab33af9:d89407d1eeb1800837c216b199b13aa8:edf8f2669728abcb30a2c66334ca4159"
     },
     {
       "key": "avatar:10000068",
@@ -1263,7 +1263,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/49015403586b9188e4c40e03cf975ae1.png",
-      "sourceHash": "release:r2:e65f18f3ad32a4d2450574dca140fd07:aadfcc76379444b86537a494223f6d59:15466e66f3f2baa8fba23c5bbf5545e0"
+      "sourceHash": "release:r2:3285b37e07fedeb08b32121508c39599:aadfcc76379444b86537a494223f6d59:b4527087a85cbb2706efd5418951e8d9"
     },
     {
       "key": "avatar:10000070",
@@ -1298,7 +1298,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/c47c5e1a5f73834a2f72e7b27913d610.png",
-      "sourceHash": "release:r2:10f484158ae0a84b87ebb81ccb1fea6b:978ce45c1ce2ab501a7c904f06dc7904:8398aebaf22940eee9775e4342424fbe"
+      "sourceHash": "release:r2:390e4007ebf780001e0ebb1a4de4bb6a:978ce45c1ce2ab501a7c904f06dc7904:2fc8227513a44639c6fa7f239a2ae319"
     },
     {
       "key": "avatar:10000072",
@@ -1326,7 +1326,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/e86b940e2a1b156607a76601c10e9f9b.png",
-      "sourceHash": "release:r2:0ccdcb9a7905ca75840006d864528a9e:3544919b4733ac60bab6e964c00e5b99:5931d4be5493a12eb239ff6183ac65f1"
+      "sourceHash": "release:r2:5310cc411eae57ea33639835d2a4c178:3544919b4733ac60bab6e964c00e5b99:b52fc923ccb858857d7b5f6905398515"
     },
     {
       "key": "avatar:10000074",
@@ -1571,7 +1571,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/f112999e1c2a371f11cb162fa97dd67d.png",
-      "sourceHash": "release:r2:1ea4d7226c8cbd8aea8798229929ed1e:7b663da4e3f745ce504ab2a300d48853:707b9431a7d02e4c846b48d9b7832c9a"
+      "sourceHash": "release:r2:6405209c6ba33aed2b640dc8afcee2a2:7b663da4e3f745ce504ab2a300d48853:73f05c1ab395cd7ef500298e2ac5ff0a"
     },
     {
       "key": "avatar:10000090",
@@ -1809,7 +1809,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/dc852c2f79f480f36fd9f05cfc5d5614.png",
-      "sourceHash": "release:r2:33222667a54bfd26ca6ce47713e5fd27:50602eeb1b5af51b0d027acf3b3968f4:0c0a48b11fca6b04fba2dd39a7a0bc8a"
+      "sourceHash": "release:r2:f9949cd633bb03f956245ac6d503b7c2:50602eeb1b5af51b0d027acf3b3968f4:5bfee12662322d3ae40d3b2432c92330"
     },
     {
       "key": "avatar:10000107",
@@ -2321,7 +2321,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/3b9cefb01ad79ac65edd444a0a413c2e.png",
-      "sourceHash": "release:r2:fb5a42f8de7ae92965b6375680d9992b:020a30ddf305f1f1c5fa41947a94114e:cdafedd7b0ada0f981892646896220c2"
+      "sourceHash": "release:r2:0ac0dc3a8afa617567462cfd92934e00:020a30ddf305f1f1c5fa41947a94114e:d99d372325d6ebfbf25f025ab24a2afb"
     },
     {
       "key": "avatar:10000129",
@@ -2335,7 +2335,7 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/a2d466b12c8542f1b6d8871baebc1ab5.png",
-      "sourceHash": "release:r2:83354927194be5a3178f46aeb4879ce6:27a61e7f537d485c99ed9b4aed33d5b2:66b11bd0d3825750a55d5cd0d36f5761"
+      "sourceHash": "release:r2:c4c36b7de16efd5b531c43b1c524cc56:27a61e7f537d485c99ed9b4aed33d5b2:d41d3a6a4c25fde385073c80b1f107cf"
     },
     {
       "key": "avatar:10000130",
@@ -2436,6 +2436,21 @@
       "sourceHash": "release:r2:62ee041e31e8da886554f739c4098fd4:91aa59789fc7fdb79ba4e50ccc72a23e:3de1b9c5943394dfb46b5f6c9de045ff"
     },
     {
+      "key": "avatar:10000142",
+      "name": "Pingmo",
+      "joinKeys": [
+        "pingmo"
+      ],
+      "branch": "beta",
+      "attributes": {
+        "element": "Hydro",
+        "weaponClass": "Polearm",
+        "rarity": 5
+      },
+      "image": "https://cdn.gachabase.net/gi/assets/56424335d86cd504eb4ad4243ebedd95.png",
+      "sourceHash": "beta:r2:f70cb7ebbbc83d17d028f73c9245285b:e635b450435e62adab60493d1cc61e47:36fe090743d7f1b5764628f132661de7"
+    },
+    {
       "key": "avatar:10000143",
       "name": "Vesna",
       "joinKeys": [
@@ -2447,7 +2462,22 @@
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/673f828e16f466cb3fffa5dac8b9f8a5.png",
-      "sourceHash": "release:r2:29fb9d630025ca7bd0981a43e8a8b69f:8521e51f7941ee0066857d5fa001e998:4fc0a5c73dc0ba4511de07476b296d74"
+      "sourceHash": "release:r2:29fb9d630025ca7bd0981a43e8a8b69f:8521e51f7941ee0066857d5fa001e998:e487d2c4d32a5a46ec164952ccd7bacb"
+    },
+    {
+      "key": "avatar:10000144",
+      "name": "Qingping",
+      "joinKeys": [
+        "qingping"
+      ],
+      "branch": "beta",
+      "attributes": {
+        "element": "Cryo",
+        "weaponClass": "Catalyst",
+        "rarity": 4
+      },
+      "image": "https://cdn.gachabase.net/gi/assets/1cf4cfa47be4bfe0b13511c6439a6c5d.png",
+      "sourceHash": "beta:r2:57e9fb0cd3200f8f72b7fc82915bd4aa:7fd1dc7bb2d74721f8bc6947348bb368:df22f25b6f1da1f9529d7cd3403beb2c"
     },
     {
       "key": "avatar:10000147",
@@ -2455,14 +2485,13 @@
       "joinKeys": [
         "danica"
       ],
-      "branch": "beta",
       "attributes": {
         "element": "Electro",
         "weaponClass": "Claymore",
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/86c4cbe06ed7831ea555f4545fd62413.png",
-      "sourceHash": "beta:r2:f5d6e03546815d5c3f8d68bc4c33d014:d89b4c3606b21c4b2051cedd6e9be001:a24385f7a8bf2d9815695e05af9251b1"
+      "sourceHash": "release:r2:f5d6e03546815d5c3f8d68bc4c33d014:d89b4c3606b21c4b2051cedd6e9be001:02c67a3a3a2796719bf72d765369297c"
     },
     {
       "key": "avatar:10000148",
@@ -2484,14 +2513,13 @@
       "joinKeys": [
         "anastasya"
       ],
-      "branch": "beta",
       "attributes": {
         "element": "Cryo",
         "weaponClass": "Bow",
         "rarity": 5
       },
       "image": "https://cdn.gachabase.net/gi/assets/e5337e123927ed861e5863dcaf027702.png",
-      "sourceHash": "beta:r2:9ea51ad7d6df41014370ed942fd8032b:88ed39edf48882ace20bf5a6c2bd5065:fddd44b62b8a309a32e7e58385bd02c8"
+      "sourceHash": "release:r2:18f472627fea9aa3e6338e1c2d0199f1:88ed39edf48882ace20bf5a6c2bd5065:d1fb080d86c501c2e88e9d01f075019b"
     },
     {
       "key": "avatar:10000150",
