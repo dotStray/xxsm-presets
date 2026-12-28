@@ -139,6 +139,10 @@
     "source": "https://cdn.gachabase.net/hsr/assets/2d70d4c8b146fb172af136ee0ac3e4ce.png",
     "sha256": "9f2825881c368b3df67c82ebc693c3a95e55976ef4f03560e95728dfb53600d5"
   },
+  "FireflyAfterflare": {
+    "source": "https://cdn.gachabase.net/hsr/assets/87e5dc9a4d7d4900fc27ab06e26e3104.png",
+    "sha256": "232493b8f7ddaedd82046b0507226b18e6ce4acaf87a871785596888d15de9ab"
+  },
   "FireflySpring": {
     "source": "https://cdn.gachabase.net/hsr/assets/c2860460be83612782abf069015053ae.png",
     "sha256": "d9bc5a045b5e044a81ee5ab4f9e8fc58232a00d8b625e83a234d033c90e1fef2"
@@ -170,6 +174,10 @@
   "Hanya": {
     "source": "https://cdn.gachabase.net/hsr/assets/faa2244d18987fd1acba90814ea1d200.png",
     "sha256": "81922f564547fca7a892955fd1c15d0d7500955ae506f64c857fe28802875b8d"
+  },
+  "Hearthlorn": {
+    "source": "https://cdn.gachabase.net/hsr/assets/39e2ecdb8d1aec282159341b4e56431b.png",
+    "sha256": "81cad436ebcd17f85123b3c8de96837b8b1a59e2cc8cb08fdcacb163fb28d257"
   },
   "Herta": {
     "source": "https://cdn.gachabase.net/hsr/assets/7ea5a61ea4dcfb27b4ec0ae05dc3b552.png",
@@ -394,6 +402,10 @@
   "YaoGuang": {
     "source": "https://cdn.gachabase.net/hsr/assets/8ca2530c42791593b72d54a850fce97e.png",
     "sha256": "7198e20d244fc140f4282618f1482ec59714937fdfe8ddf8ec2893115ec951c1"
+  },
+  "YaoGuangFleeting": {
+    "source": "https://cdn.gachabase.net/hsr/assets/8878222db8d4b9e6616c8550c7f07834.png",
+    "sha256": "f2faee9066a19a007bcd7f2438516413af422b7b5e4a6652b10965af2791ab0a"
   },
   "Yukong": {
     "source": "https://cdn.gachabase.net/hsr/assets/c5cd1d4da24821fbd7b73b783071dbe1.png",

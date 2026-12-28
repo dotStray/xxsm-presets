@@ -1,15 +1,15 @@
 {
   "packSchemaVersion": 1,
   "gameId": "starrail",
-  "packVersion": "2026.11.16",
-  "generatedAt": "2026-11-16T00:00:00Z",
+  "packVersion": "2026.12.28",
+  "generatedAt": "2026-12-28T00:00:00Z",
   "builder": "packbuilder 0.1.0",
   "authoredBy": "official",
   "minAppVersion": "0.1.0",
   "counts": {
-    "variants": 103,
-    "skins": 10,
-    "images": 101
+    "variants": 106,
+    "skins": 11,
+    "images": 104
   },
   "sources": [
     {

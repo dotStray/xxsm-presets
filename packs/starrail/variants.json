@@ -493,6 +493,19 @@
     }
   },
   {
+    "internalName": "FireflyAfterflare",
+    "displayName": "Firefly • Afterflare",
+    "baseCharacterId": null,
+    "isDefaultVariant": true,
+    "modFilesName": "FireflyAfterflare",
+    "image": "images/FireflyAfterflare.webp",
+    "attributes": {
+      "element": "fire",
+      "rarity": 5
+    },
+    "hashesPending": true
+  },
+  {
     "internalName": "FireflySpring",
     "displayName": "Spring Missive",
     "baseCharacterId": "Firefly",
@@ -595,6 +608,20 @@
       "path": "harmony",
       "rarity": 4
     }
+  },
+  {
+    "internalName": "Hearthlorn",
+    "displayName": "Hearthlorn",
+    "baseCharacterId": null,
+    "isDefaultVariant": true,
+    "modFilesName": "Hearthlorn",
+    "image": "images/Hearthlorn.webp",
+    "attributes": {
+      "element": "physical",
+      "path": "harmony",
+      "rarity": 5
+    },
+    "hashesPending": true
   },
   {
     "internalName": "Herta",
@@ -1359,6 +1386,20 @@
       "path": "elation",
       "rarity": 5
     }
+  },
+  {
+    "internalName": "YaoGuangFleeting",
+    "displayName": "Fleeting Glow",
+    "baseCharacterId": "YaoGuang",
+    "isDefaultVariant": false,
+    "modFilesName": "YaoGuangFleeting",
+    "image": "images/YaoGuangFleeting.webp",
+    "attributes": {
+      "element": "physical",
+      "path": "elation",
+      "rarity": 5
+    },
+    "hashesPending": true
   },
   {
     "internalName": "Yukong",

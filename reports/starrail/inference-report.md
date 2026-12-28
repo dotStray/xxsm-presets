@@ -14,3 +14,4 @@
 | SAM | Firefly | override: part of Firefly, its hashes are Firefly's | high |
 | SparxieCandy | Sparxie | the character list names it as an outfit | high |
 | StelleVigor | Stelle | override: an outfit of Stelle | high |
+| YaoGuangFleeting | YaoGuang | the character list names it as an outfit | high |

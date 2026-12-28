@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-21T00:00:00Z",
+  "updatedAt": "2026-12-28T00:00:00Z",
   "packs": [
     {
       "gameId": "genshin",
@@ -12,7 +12,7 @@
           "packVersion": "2026.12.21",
           "packSchemaVersion": 1,
           "minAppVersion": "0.1.0",
-          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.12.21/genshin-2026.12.21.zip",
+          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.12.28/genshin-2026.12.21.zip",
           "sha256": "e94c2f706c562208022c26518fd1811d519f2eb8872d7b73a8df1edf849594f3",
           "sizeBytes": 3299225,
           "changelog": "130 characters and 30 skins, 24 still waiting for hashes."
@@ -70,6 +70,15 @@
       "shortName": "HSR",
       "importer": "SRMI",
       "versions": [
+        {
+          "packVersion": "2026.12.28",
+          "packSchemaVersion": 1,
+          "minAppVersion": "0.1.0",
+          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.12.28/starrail-2026.12.28.zip",
+          "sha256": "dd352274bb1acf93d14a9324c76319927f8074e575ed6e00d663495105df550d",
+          "sizeBytes": 1301509,
+          "changelog": "95 characters and 11 skins, 5 still waiting for hashes."
+        },
         {
           "packVersion": "2026.11.16",
           "packSchemaVersion": 1,
@@ -136,7 +145,7 @@
           "packVersion": "2026.12.21",
           "packSchemaVersion": 1,
           "minAppVersion": "0.1.0",
-          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.12.21/zenless-2026.12.21.zip",
+          "url": "https://github.com/dotStray/xxsm-presets/releases/download/2026.12.28/zenless-2026.12.21.zip",
           "sha256": "7c2a2fe8c9f03a0fecaa23f68b381cfa77195526ab7ea00e0f9464910d93521b",
           "sizeBytes": 4290901,
           "changelog": "70 characters and 36 skins, 14 still waiting for hashes."

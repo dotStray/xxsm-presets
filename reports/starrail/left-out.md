@@ -1,8 +1,10 @@
 # starrail: what the character list has that the pack does not
 
-26 entries in the character list are not in the pack. Nothing the list has is left out without being named here. To add one anyway, give it a name in "join" in `overrides/starrail.json`, keyed by the entry below.
+28 entries in the character list are not in the pack. Nothing the list has is left out without being named here. To add one anyway, give it a name in "join" in `overrides/starrail.json`, keyed by the entry below.
 
 - `skin:1141501` **The Promise's "∞" (Cyrene)** — gachabase lists it as a light-cone look (weapon_skins): it changes only the weapon, not the outfit, so mods for her outfit need nothing new.
+- `avatar:8011` **nickname** — it has no name in the source yet; it is added the week it gets one.
+- `avatar:8012` **nickname** — it has no name in the source yet; it is added the week it gets one.
 - `avatar:6022` **March 7th** — its number is outside the playable range (config → roster → include): a trial version, an event form or the like.
 - `avatar:6023` **Skott's Specially Appointed IPC Mech** — its number is outside the playable range (config → roster → include): a trial version, an event form or the like.
 - `avatar:6024` **Bloodstained Lupine** — its number is outside the playable range (config → roster → include): a trial version, an event form or the like.
